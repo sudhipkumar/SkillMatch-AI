@@ -86,36 +86,3 @@ SkillMatch-AI/
 │   └── vite.config.js
 └── README.md
 ```
-
-Getting Started (Local Setup)
-Clone the repository
-
-Bash
-git clone <YOUR_REPO_URL>
-cd SkillMatch-AI
-Set up and start the backend (backend/)
-
-Bash
-cd backend
-npm install
-
-# Create a .env file with your actual environment variables (e.g., PORT, MONGO*URI, JWT_SECRET, CLOUDINARY*\*)
-
-npm start
-Set up and start the frontend (frontend/)
-
-Bash
-cd frontend
-npm install
-
-# Add any frontend environment variables (such as your API base URL) if required
-
-npm run dev
-The Vite development server starts on http://localhost:5173/.
-
-Future Scope
-AI-Assisted Matching & Resumes: Recommend relevant roles and help tailor student resumes using profile and skill data.
-
-Multi-Institution Support: Expand beyond a single campus/department to serve multiple colleges and universities.
-
-Dedicated Mobile App: Deliver faster on-the-go notifications and application tracking on mobile devices.

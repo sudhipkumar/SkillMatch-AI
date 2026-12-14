@@ -63,19 +63,7 @@ The platform supports distinct workflows and dashboards tailored to each user ro
 
 ---
 
-## Project Screenshots
-
-> _Tip: Replace or link your UI captures here (Landing Page, Student Registration/Login, Management Dashboard, Companies Directory, and Student Approval Requests) so recruiters can see your UI polish immediately._[cite: 1]
-
-- `Landing & Portal Entry` — `[Add screenshot path]`[cite: 1]
-- `Student Registration & Login` — `[Add screenshot path]`[cite: 1]
-- `Management & TPO Dashboards` — `[Add screenshot path]`[cite: 1]
-
----
-
 ## Getting Started (Local Setup)
-
-> _Update folder names, scripts, and `.env` keys below to match your exact repository structure._
 
 1. **Clone the repository**
    ```bash

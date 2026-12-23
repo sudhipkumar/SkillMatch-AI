@@ -1,6 +1,6 @@
 # SkillMatch-AI
 
-A centralized, role-based college placement management platform built on the **MERN stack** to streamline campus hiring workflows across students, Training & Placement Officers (TPOs), institution management, and system administrators.
+A centralized, role-based college placement management platform built on the **MERN STACK** to streamline campus hiring workflows across students, Training & Placement Officers (TPOs), institution management, and system administrators.
 
 <!-- [![Live Demo](https://img.shields.io/badge/demo-live-brightgreen)](YOUR_LIVE_DEMO_URL) -->
 
